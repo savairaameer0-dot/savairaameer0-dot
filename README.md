@@ -185,4 +185,4 @@ Currently leveling up with **React**, **Tailwind CSS**, and **MongoDB** — new 
 
 <p align="center">🕷️ ⋆｡˚ ✧ ⋆ 🕸️ ⋆ ✧ ˚｡⋆ 🕷️</p>
 
-🕸️ Scroll depth: 100%. Your friendly neighborhood dev thanks you for stopping by.
+🕸️ Scroll depth: 100%. Thanks for stopping by.🎀🕷️
