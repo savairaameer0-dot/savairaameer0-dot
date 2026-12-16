@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="assets/banner.png" alt="Savaira Ameer, Full-Stack Developer"/>
+<img width="100%" src=".github/assets/banner.png" alt="Savaira Ameer, Full-Stack Developer"/>
 
 <a href="#about-me">About</a> ✿ <a href="#tech-stack">Tools</a> ✿ <a href="#featured-projects">Work</a> ✿ <a href="#connect">Say hello</a>
 
-<img width="100%" src="assets/divider.png" alt=""/>
+<img width="100%" src=".github/assets/divider.png" alt=""/>
 </div>
 
 ## About Me
@@ -39,7 +39,7 @@ const savaira = {
 </tr>
 </table>
 
-<img width="100%" src="assets/divider.png" alt=""/>
+<img width="100%" src=".github/assets/divider.png" alt=""/>
 
 ## Tech Stack
 
@@ -53,7 +53,7 @@ const savaira = {
 
 </div>
 
-<img width="100%" src="assets/divider.png" alt=""/>
+<img width="100%" src=".github/assets/divider.png" alt=""/>
 
 ## Featured Projects
 
@@ -63,7 +63,7 @@ const savaira = {
 | [**Photo Booth**](https://github.com/savairaameer0-dot/Photo-Booth) | Retro film strips, live CSS filters, SVG stickers, undo/redo and countdown |
 | [**Portfolio**](https://github.com/savairaameer0-dot/Portfolio) | Terminal-themed site with a rule-based chatbot and contact form |
 
-<img width="100%" src="assets/divider.png" alt=""/>
+<img width="100%" src=".github/assets/divider.png" alt=""/>
 
 ## GitHub Stats
 
@@ -86,7 +86,7 @@ const savaira = {
 
 </div>
 
-<img width="100%" src="assets/divider.png" alt=""/>
+<img width="100%" src=".github/assets/divider.png" alt=""/>
 
 ## Connect
 
@@ -96,7 +96,7 @@ const savaira = {
 <a href="mailto:savairaameer0@gmail.com"><img src="https://img.shields.io/badge/Gmail-D81B60?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/savairaameer0-dot"><img src="https://img.shields.io/badge/GitHub-AD1457?style=for-the-badge&logo=github&logoColor=white"/></a>
 
-<img width="100%" src="assets/footer.png" alt="Bougainvillea flowers"/>
+<img width="100%" src=".github/assets/footer.png" alt="Bougainvillea flowers"/>
 
 🎀 Scroll depth: 100%. Thanks for stopping by. 🎀🕷️
 
