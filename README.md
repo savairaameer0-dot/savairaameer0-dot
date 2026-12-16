@@ -35,7 +35,6 @@ const savaira = {
 <td width="25%" align="center"><br/><b>Focus</b><br/><sub>MERN Stack</sub></td>
 <td width="25%" align="center"><br/><b>Building</b><br/><sub>Portfolio Projects</sub></td>
 <td width="25%" align="center"><br/><b>Open To</b><br/><sub>Freelance Work</sub></td>
-<td width="25%" align="center"><br/><b>2026 Goal</b><br/><sub>First Client Project</sub></td>
 </tr>
 </table>
 
